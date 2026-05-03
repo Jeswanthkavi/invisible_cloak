@@ -117,7 +117,3 @@
 
 ---
 
-Document created at `docs/invisible_cloak_and_color_calibration_explanation.md`. If you'd like, I can:
-- Commit this file to git, or
-- Insert the calibrated HSV values into `invisible_cloak.py` for you, or
-- Add live UI controls to trigger background capture.
