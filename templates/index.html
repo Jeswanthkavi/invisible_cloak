@@ -1,0 +1,180 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invisible Cloak AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body> -->
+    <!-- Floating particles -->
+    <!-- <div class="particle" style="top: 10%; left: 10%; animation-delay: 0s;"></div>
+    <div class="particle" style="top: 20%; left: 80%; animation-delay: -1s;"></div>
+    <div class="particle" style="top: 60%; left: 20%; animation-delay: -2s;"></div>
+    <div class="particle" style="top: 80%; left: 70%; animation-delay: -3s;"></div>
+    <div class="particle" style="top: 30%; left: 50%; animation-delay: -4s;"></div>
+    <div class="particle" style="top: 70%; left: 30%; animation-delay: -5s;"></div>
+    <div class="particle" style="top: 15%; left: 60%; animation-delay: -6s;"></div>
+    <div class="particle" style="top: 85%; left: 40%; animation-delay: -7s;"></div>
+
+    <div class="container">
+        <h1>🪄 Invisible Cloak AI</h1>
+        <p class="description">Experience the ultimate magic of invisibility! Our advanced AI technology creates seamless, crystal-clear invisibility effects. Click below to unleash the power of the invisible cloak.</p>
+
+        <button id="startBtn" class="btn">🚀 Activate Magic</button>
+        <button id="stopBtn" class="btn stop-btn" style="display: none;">⏹️ Stop Magic</button>
+
+        <div id="loading" class="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Initializing quantum invisibility field...</p>
+        </div>
+
+        <div id="videoContainer" class="video-container">
+            <div class="video-box">
+                <img id="videoStream" src="" alt="Invisible Cloak Stream">
+            </div>
+            <p class="instruction">✨ Hold up your blue magical cloth and become invisible!</p>
+        </div>
+
+        <div id="errorMessage" class="error-message" style="display: none;">
+            <p>Unable to start camera stream. Please check if the webcam is connected and restart the app.</p>
+        </div>
+
+        <div class="footer">
+            <p>Powered by advanced computer vision magic ✨</p>
+        </div>
+    </div>
+
+    <script>
+        const startBtn = document.getElementById('startBtn');
+        const stopBtn = document.getElementById('stopBtn');
+        const videoContainer = document.getElementById('videoContainer');
+        const videoStream = document.getElementById('videoStream');
+        const loading = document.getElementById('loading');
+        const errorMessage = document.getElementById('errorMessage');
+
+        startBtn.addEventListener('click', function() {
+            errorMessage.style.display = 'none';
+            loading.style.display = 'block';
+            startBtn.style.display = 'none';
+
+            // Enhanced loading time for better background capture
+            setTimeout(() => {
+                loading.style.display = 'none';
+                videoStream.src = "{{ url_for('video') }}?nocache=" + Date.now();
+                videoContainer.style.display = 'block';
+                stopBtn.style.display = 'inline-block';
+            }, 4500); // 4.5 seconds for enhanced background capture
+        });
+
+        stopBtn.addEventListener('click', function() {
+            videoStream.src = "";
+            videoContainer.style.display = 'none';
+            stopBtn.style.display = 'none';
+            startBtn.style.display = 'inline-block';
+        });
+
+        videoStream.onload = function() {
+            errorMessage.style.display = 'none';
+        };
+
+        videoStream.onerror = function() {
+            loading.style.display = 'none';
+            errorMessage.style.display = 'block';
+            videoContainer.style.display = 'none';
+            stopBtn.style.display = 'none';
+            startBtn.style.display = 'inline-block';
+        };
+    </script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invisible Cloak AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Floating particles -->
+    <div class="particle" style="top: 10%; left: 10%; animation-delay: 0s;"></div>
+    <div class="particle" style="top: 20%; left: 80%; animation-delay: -1s;"></div>
+    <div class="particle" style="top: 60%; left: 20%; animation-delay: -2s;"></div>
+    <div class="particle" style="top: 80%; left: 70%; animation-delay: -3s;"></div>
+    <div class="particle" style="top: 30%; left: 50%; animation-delay: -4s;"></div>
+    <div class="particle" style="top: 70%; left: 30%; animation-delay: -5s;"></div>
+    <div class="particle" style="top: 15%; left: 60%; animation-delay: -6s;"></div>
+    <div class="particle" style="top: 85%; left: 40%; animation-delay: -7s;"></div>
+
+    <div class="container">
+        <h1>🪄 Invisible Cloak AI</h1>
+        <p class="description">Experience the ultimate magic of invisibility! Our advanced AI technology creates seamless, crystal-clear invisibility effects. Click below to unleash the power of the invisible cloak.</p>
+
+        <button id="startBtn" class="btn">🚀 Activate Magic</button>
+        <button id="stopBtn" class="btn stop-btn" style="display: none;">⏹️ Stop Magic</button>
+
+        <div id="loading" class="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Initializing quantum invisibility field...</p>
+        </div>
+
+        <div id="videoContainer" class="video-container">
+            <div class="video-box">
+                <img id="videoStream" src="" alt="Invisible Cloak Stream">
+            </div>
+            <p class="instruction">✨ Hold up your blue magical cloth and become invisible!</p>
+        </div>
+
+        <div id="errorMessage" class="error-message" style="display: none;">
+            <p>Unable to start camera stream. Please check if the webcam is connected and restart the app.</p>
+        </div>
+
+        <div class="footer">
+            <p>Powered by advanced computer vision magic ✨</p>
+        </div>
+    </div>
+
+    <script>
+        const startBtn = document.getElementById('startBtn');
+        const stopBtn = document.getElementById('stopBtn');
+        const videoContainer = document.getElementById('videoContainer');
+        const videoStream = document.getElementById('videoStream');
+        const loading = document.getElementById('loading');
+        const errorMessage = document.getElementById('errorMessage');
+
+        startBtn.addEventListener('click', function() {
+            errorMessage.style.display = 'none';
+            loading.style.display = 'block';
+            startBtn.style.display = 'none';
+
+            // Enhanced loading time for better background capture
+            setTimeout(() => {
+                loading.style.display = 'none';
+                videoStream.src = "{{ url_for('video') }}?nocache=" + Date.now();
+                videoContainer.style.display = 'block';
+                stopBtn.style.display = 'inline-block';
+            }, 4500); // 4.5 seconds for enhanced background capture
+        });
+
+        stopBtn.addEventListener('click', function() {
+            videoStream.src = "";
+            videoContainer.style.display = 'none';
+            stopBtn.style.display = 'none';
+            startBtn.style.display = 'inline-block';
+        });
+
+        videoStream.onload = function() {
+            errorMessage.style.display = 'none';
+        };
+
+        videoStream.onerror = function() {
+            loading.style.display = 'none';
+            errorMessage.style.display = 'block';
+            videoContainer.style.display = 'none';
+            stopBtn.style.display = 'none';
+            startBtn.style.display = 'inline-block';
+        };
+    </script>
+</body>
+</html>
